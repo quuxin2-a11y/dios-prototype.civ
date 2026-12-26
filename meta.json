@@ -1,0 +1,70 @@
+{
+ "t": 1798291839442,
+ "cameras": 29763,
+ "networks": [
+  "Parks & volcanoes (NPS \u00b7 USGS)",
+  "NYC DOT",
+  "Caltrans (California)",
+  "Iowa DOT",
+  "TfL JamCams (London)",
+  "Fintraffic (Finland)",
+  "DriveBC (British Columbia)",
+  "ALERTCalifornia wildfire cams",
+  "LTA (Singapore)",
+  "Hong Kong Transport Dept",
+  "Minnesota DOT",
+  "Colorado DOT",
+  "Nebraska DOT",
+  "Kansas DOT",
+  "Indiana DOT",
+  "Kentucky DOT",
+  "Massachusetts DOT",
+  "Illinois DOT",
+  "South Dakota DOT",
+  "TxDOT (Texas, incl. toll roads)",
+  "TxDOT live video (DriveTexas)",
+  "Wisconsin 511",
+  "Utah 511",
+  "US DOT cameras (OpenTrafficCamMap list)"
+ ],
+ "layers": {
+  "storm": 0,
+  "tide": 302,
+  "tsunami": 1,
+  "fireperim": 21,
+  "space": 0,
+  "border": 44,
+  "shelters": 2,
+  "outages": 64,
+  "fema": 267,
+  "nwr": 1035,
+  "smoke": 0,
+  "firehot": 146,
+  "outbreaks": 15,
+  "airdelay": 8,
+  "advisory": 201,
+  "economy": 210,
+  "currency": 240,
+  "volcano": 1206,
+  "drought": 266,
+  "countryfacts": 211,
+  "farming": 210,
+  "cables": 715,
+  "conflict": 652,
+  "military": 22,
+  "crime": 27,
+  "leaders": 250
+ },
+ "rovers": {
+  "m20": {
+   "lat": 18.43556,
+   "lon": 77.23274,
+   "sol": 2072
+  },
+  "msl": {
+   "lat": -4.82915,
+   "lon": 137.38969,
+   "sol": 5109
+  }
+ }
+}
